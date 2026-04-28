@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalha Naval</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Anime.js (Animações) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img id="logoSenac" src="src/img/logo-senac.png" alt="Logo Senac">
+        </div>
+        <div class="info-jogo">
+            <div>Pontuação: <span id="pontuacaoAtual">0</span></div>
+            <div>Tempo: <span id="cronometro">10:00</span></div>
+        </div>
+        <div class="botoes-header">
+            <button id="botaoPause" class="botao-icone"><i class="fa-solid fa-pause"></i></button>
+            <button id="botaoTema" class="botao-icone"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <div id="areaStatus" class="area-status">
+            <p id="mensagemStatus">Posicione seus navios ou clique em "Iniciar Jogo"!</p>
+        </div>
+
+        <div class="container-tabuleiros">
+            <div class="container-individual">
+                <h2>Seu Oceano</h2>
+                <div id="tabuleiroJogador" class="tabuleiro"></div>
+            </div>
+            <div class="container-individual">
+                <h2>Oceano Inimigo</h2>
+                <div id="tabuleiroComputador" class="tabuleiro"></div>
+            </div>
+        </div>
+
+        <div class="botoes-controle">
+            <button id="botaoIniciarJogo" class="botao-principal" style="display: none;">Iniciar Jogo</button>
+        </div>
+    </main>
+
+    <!-- Modal de Início -->
+    <div id="modalInicio" class="modal-overlay visivel">
+        <div class="modal-conteudo">
+            <h1>Batalha Naval</h1>
+            <p>Bem-vindo, comandante! Prepare-se para a batalha.</p>
+            <div class="botoes-modal-inicio">
+                <button id="botaoPosicionamentoAleatorio" class="botao-principal">Iniciar Jogo</button>
+                <a href="ranking.html" class="botao-secundario">Ranking</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Pause MODIFICADO -->
+    <div id="modalPause" class="modal-overlay">
+        <div class="modal-conteudo">
+            <h2>Jogo Pausado</h2>
+            <p>A batalha está em espera. O que deseja fazer?</p>
+            <div class="botoes-modal-pause">
+                <button id="botaoContinuar" class="botao-principal">Continuar</button>
+                <button id="botaoReiniciarPausado" class="botao-secundario">Menu Principal</button>
+                <!-- Botão Menu Principal foi removido -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de Fim de Jogo -->
+    <div id="modalFimDeJogo" class="modal-overlay">
+        <div class="modal-conteudo">
+            <h2 id="tituloFimDeJogo">Fim de Jogo!</h2>
+            <p id="mensagemFimDeJogo">A batalha terminou. Veja seu resultado.</p>
+            <p>Pontuação Final: <span id="pontuacaoFinal">0</span></p>
+            <div class="form-ranking">
+                <input type="text" id="inputNomeJogador" placeholder="Digite seu nome" maxlength="15">
+                <button id="botaoSalvarRanking" class="botao-principal">Salvar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>

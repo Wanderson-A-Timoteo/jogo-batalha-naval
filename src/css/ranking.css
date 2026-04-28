@@ -1,0 +1,162 @@
+/* --- Variáveis de Tema (consistente com style.css) --- */
+:root {
+    --cor-primaria: #003366;
+    /* Azul Senac */
+    --cor-secundaria: #FF6600;
+    /* Laranja Senac */
+    --cor-fundo: #f0f8ff;
+    /* Azul bem claro */
+    --cor-texto: #333;
+    --cor-borda: #ccc;
+    --cor-fundo-conteudo: #fff;
+    --sombra-padrao: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode {
+    --cor-primaria: #FF6600;
+    --cor-secundaria: #0055a4;
+    --cor-fundo: #121212;
+    --cor-texto: #f0f0f0;
+    --cor-borda: #444;
+    --cor-fundo-conteudo: #222;
+    --sombra-padrao: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Estilos Globais --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    transition: background-color 0.3s, color 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* --- Cabeçalho MODIFICADO --- */
+header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    /* Modificado para alinhar itens */
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--cor-fundo-conteudo);
+    box-shadow: var(--sombra-padrao);
+    border-bottom: 2px solid var(--cor-primaria);
+}
+
+.logo-container img {
+    height: 50px;
+}
+
+/* ESTILOS PARA O BOTÃO DE TEMA */
+.botoes-header-ranking {
+    display: flex;
+    gap: 1rem;
+}
+
+.botao-icone {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid var(--cor-texto);
+    color: var(--cor-texto);
+    background: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.botao-icone:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+
+/* --- Conteúdo Principal --- */
+main {
+    flex-grow: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    width: 100%;
+}
+
+.container-ranking {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--cor-fundo-conteudo);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: var(--sombra-padrao);
+    text-align: center;
+}
+
+h1 {
+    color: var(--cor-primaria);
+    margin-bottom: 2rem;
+}
+
+.tabela-ranking-container {
+    margin-bottom: 2rem;
+}
+
+#tabelaRanking {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#tabelaRanking th,
+#tabelaRanking td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+#tabelaRanking thead th {
+    background-color: var(--cor-primaria);
+    color: white;
+    font-weight: 600;
+}
+
+#tabelaRanking tbody tr:nth-child(even) {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode #tabelaRanking tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+#tabelaRanking td:first-child {
+    font-weight: 700;
+    text-align: center;
+    width: 100px;
+}
+
+.botao-voltar {
+    display: inline-block;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cor-primaria);
+    color: white;
+}
+
+.botao-voltar:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}

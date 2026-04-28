@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranking - Batalha Naval</title>
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="src/css/ranking.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img id="logoSenacRanking" src="src/img/logo-senac.png" alt="Logo Senac">
+        </div>
+        <!-- BOTÃO DE TEMA ADICIONADO -->
+        <div class="botoes-header-ranking">
+            <button id="botaoTemaRanking" class="botao-icone"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </header>
+
+    <main>
+        <div class="container-ranking">
+            <h1>Melhores Pontuações</h1>
+            <div class="tabela-ranking-container">
+                <table id="tabelaRanking">
+                    <thead>
+                        <tr>
+                            <th>Posição</th>
+                            <th>Nome</th>
+                            <th>Pontuação</th>
+                        </tr>
+                    </thead>
+                    <tbody id="corpoTabelaRanking">
+                        <!-- Linhas serão inseridas via JavaScript -->
+                    </tbody>
+                </table>
+                <p id="mensagemSemRanking" style="display: none;">Nenhuma pontuação registrada ainda.</p>
+            </div>
+            <a href="index.html" class="botao-voltar">Voltar</a>
+        </div>
+    </main>
+
+    <script src="src/js/ranking.js"></script>
+</body>
+
+</html>
